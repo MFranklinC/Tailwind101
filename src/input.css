@@ -1,1 +1,37 @@
 @import "tailwindcss";
+
+.profile-section {
+    @apply bg-pink-500 text-center mt-5 p-20 rounded-xl md:shadow-xl/30 md:drop-shadow-lg mr-5 ml-5;
+}
+
+.profile-container {
+    @apply flex items-center justify-center space-x-6;
+}
+
+.profile-image {
+    @apply w-32 h-32 rounded-full hidden md:block;
+}
+
+.profile-text {
+    @apply text-center;
+}
+
+.h1 {
+    @apply md:text-lg lg:text-xl xl:text-2xl text-white font-sans;
+}
+
+.h2 {
+    @apply md:text-lg lg:text-xl xl:text-2xl text-white mt-5 font-sans text-justify;
+}
+
+.profile-description {
+    @apply md:text-lg lg:text-xl xl:text-2xl text-white mt-5 font-sans text-justify;
+}
+
+.places-grid {
+    @apply grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4;
+}
+
+.place-item {
+    @apply bg-pink-300 hover:bg-pink-500 text-center font-semibold md:shadow-xl/20 rounded-xl md:drop-shadow-lg p-4;
+}
